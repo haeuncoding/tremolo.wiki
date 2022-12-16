@@ -6,7 +6,7 @@
 [Tremolo App Live]()
 
 * [Feature List](Feature-List)
-* Schema
+* [Schema](Schema)
 * Sample States
 * Front-end Routes
 * Back-end Routes
