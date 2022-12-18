@@ -8,6 +8,6 @@
 * [Feature List](Feature-List)
 * [Schema](Schema)
 * Sample States
-* Front-end Routes
-* Back-end Routes
+* [Front End Routes](Front-End-Routes)
+* Back End Routes
 
