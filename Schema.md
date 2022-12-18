@@ -35,8 +35,8 @@
 | `condition`     |     string    | not null                       |
 | `price`         |     float     | not null                       |
 | `location`      |     string    | not null                       |
-| `color`         |     string    | not null                       |
-| `year_made`     |    integer    | not null                       |
+| `color`         |     string    |                                |
+| `year_made`     |     string    |                                |
 | `description`   |      text     | not null                       |
 | `created_at`    |    datetime   | not null                       |
 | `updated_at`    |    datetime   | not null                       |
