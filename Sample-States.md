@@ -9,10 +9,10 @@
         categoryId: 1,
         listingTitle: "Schocter Guitar Oman-7",
         description: "Only used in studio, treated with love and care. Free shipping to CONUS.",
-        price: 650.00
+        price: 650.00,
         color: "Ferrari Red",
         condition: "Fair",
-        location: "Chicago, IL"
+        location: "Chicago, IL",
         year_made: "2010s"
       },
       2: {
@@ -22,10 +22,10 @@
         categoryId: 3,
         listingTitle: "Chise Blass Mooper",
         description: "Gigging pedal - no longer need and looking to sell. Serial Number #008",
-        price: 450.00
+        price: 450.00,
         color: "Original",
         condition: "Poor",
-        location: "Chicago, IL"
+        location: "Chicago, IL",
         year_made: "2020"
       },
       3: {
@@ -35,10 +35,10 @@
         categoryId: 2,
         listingTitle: "Peacewick Ferrari Standard Ash",
         description: "Got it for the girlfriend, but she's broken up with me. Don't need this anymore. 900 OBO.",
-        price: 900.00
+        price: 900.00,
         color: "Natural finish",
         condition: "Mint",
-        location: "Scranton, PA"
+        location: "Scranton, PA",
         year_made: "2021"
       }
     },
@@ -72,7 +72,7 @@
          id: 5, 
          reviewerId: 2,
          reviewedId: 3,
-         rating: 3
+         rating: 3,
          body: "All good aside from there being a small nick on the guitar not shown in pics. Plays well and packed well."
         }
    },
