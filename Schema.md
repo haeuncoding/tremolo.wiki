@@ -70,22 +70,39 @@
 * `belongs_to owner`
 
 ---
-`reviews`
+`shop_reviews`
 ---
-| **column name** | **data type** | **details**                    |
-|-----------------|---------------|--------------------------------|
-| `id`            |     bigint    | not null, primary key          |
-| `reviewer_id`   |     bigint    | not null, indexed, foreign_key |
-| `reviewed_id`   |     bigint    | not null, indexed, foreign_key |
-| `created_at`    |    datetime   | not null                       |
-| `updated_at`    |    datetime   | not null                       |
+| **column name**      | **data type** | **details**                    |
+|----------------------|---------------|--------------------------------|
+| `id`                 |     bigint    | not null, primary key          |
+| `shop_reviewer_id`   |     bigint    | not null, indexed, foreign_key |
+| `shop_reviewed_id`   |     bigint    | not null, indexed, foreign_key |
+| `created_at`         |    datetime   | not null                       |
+| `updated_at`         |    datetime   | not null                       |
 
-* `reviewer_id` references `users`
-* `reviewed_id` references `shops` and `buyers`
-* index on `reviewer_id`
-* index on `reviewed_id`
-* `belongs_to reviewer`
-* `has_one reviewed`
+* `shop_reviewer_id` references `users`
+* `shop_reviewed_id` references `shops`
+* index on `shop_reviewer_id`
+* index on `shop_reviewed_id`
+* `belongs_to shop_reviewer`
+* `has_one shop_reviewed`
+---
+`listing_reviews`
+---
+| **column name**         | **data type** | **details**                    |
+|-------------------------|---------------|--------------------------------|
+| `id`                    |     bigint    | not null, primary key          |
+| `listing_reviewer_id`   |     bigint    | not null, indexed, foreign_key |
+| `listing_reviewed_id`   |     bigint    | not null, indexed, foreign_key |
+| `created_at`            |    datetime   | not null                       |
+| `updated_at`            |    datetime   | not null                       |
+
+* `listing_reviewer_id` references `users`
+* `listing_reviewed_id` references `shops` and `buyers`
+* index on `listing_reviewer_id`
+* index on `listing_reviewed_id`
+* `belongs_to listing_reviewer`
+* `has_one listing_reviewed`
 ---
 `categories`
 ---
