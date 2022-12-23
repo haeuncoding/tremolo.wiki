@@ -31,10 +31,15 @@
 > * `GET /api/users/:shop_id` - returns a shop and its listings.
 > * `DELETE /api/users/:shop_id` - deletes a shop and its listings.
 
-`reviews`
-> * `POST /api/reviews` - creates a review.
-> * `PATCH /api/reviews/:id` - edits a review.  
-> * `DELETE /api/reviews/:id` - removes a review.
+`shop_reviews`
+> * `POST /api/shop_reviews` - creates a review.
+> * `PATCH /api/shop_reviews/:id` - edits a review.  
+> * `DELETE /api/shop_reviews/:id` - removes a review.
+
+`listing_reviews`
+> * `POST /api/listing_reviews` - creates a review.
+> * `PATCH /api/listing_reviews/:id` - edits a review.  
+> * `DELETE /api/listing_reviews/:id` - removes a review.
 
 `categories`
 > * `GET /api/categories/:id` - gets a category and its various listings.  
