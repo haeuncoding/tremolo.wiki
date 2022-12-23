@@ -1,4 +1,7 @@
 # Feature List 
+
+Tremolo is an app where people can sell their used and new musical equipment and instruments.
+
 ### 1. Hosting (12/22/22)
 
 ### 2. User Auth (12/23/22, 2 Days)
@@ -7,6 +10,7 @@
  * Users cannot use certain features without logging in.
 
 ### 3. Listings (12/25/22, 3-4 Days)
+ * Users will be able to create, read, update, and destroy listings - the primary C.R.U.D. feature.
  * Users will be able to create listings for new or used instruments, and set their price.
  * They will also be required to include pictures, price, shipping, and a description that consists of a dropdown menu of the instrument/equipment condition and a text description.
  * Users will also be able to search for listings based on criteria, such as instrument/equipment type, make/model, year made, color, condition, price, and location.
